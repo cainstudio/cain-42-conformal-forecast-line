@@ -1,0 +1,38 @@
+[
+ {
+  "bundle": "rbc-robust-conformal-2026-11-29",
+  "seal": "OMEGA-000000829",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T21:53:00Z",
+  "sealed_merkle_root": "885e1560a7124c2e35055f5135a7e696c9c4a88f9db975c80ab1eecb47982b5a",
+  "root_matches": true,
+  "study_verdict": "ROBUST_CONFORMAL_SUPPORTED"
+ },
+ {
+  "bundle": "fdc-forecast-docket-2026-11-29",
+  "seal": "OMEGA-000000837",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T22:20:11Z",
+  "sealed_merkle_root": "4a6d395880181b88ac073ed889c8174fc921a088e77d3276a7a607253406046f",
+  "root_matches": true,
+  "study_verdict": "FORECAST_DOCKET_VERIFIED"
+ },
+ {
+  "bundle": "cfi-conformal-forecast-2026-11-29",
+  "seal": "OMEGA-000000818",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T20:57:00Z",
+  "sealed_merkle_root": "145c4a86a78300266c8c406ec639d1a4d79181be2567a5f6b6200d8f05bc8c5a",
+  "root_matches": true,
+  "study_verdict": "CONFORMAL_FORECAST_SUPPORTED"
+ },
+ {
+  "bundle": "ada-adaptive-conformal-2026-11-29",
+  "seal": "OMEGA-000000820",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T21:15:37Z",
+  "sealed_merkle_root": "43c28d36eeb024fd43ddacb5b8d5f2813c1923be70e55944b80dcae472406009",
+  "root_matches": true,
+  "study_verdict": "ADAPTIVE_CONFORMAL_SUPPORTED"
+ }
+]

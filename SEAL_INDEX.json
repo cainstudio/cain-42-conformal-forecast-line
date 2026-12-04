@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "rbc-robust-conformal-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rbc-robust-conformal-2026-11-29/",
+   "decision_id": "fd_816402861038438db8a2e72a",
+   "ip_flagged": 0,
+   "merkle_root": "885e1560a7124c2e35055f5135a7e696c9c4a88f9db975c80ab1eecb47982b5a",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000829",
+   "seal_number": 829,
+   "sealed_at": "2026-11-28T21:53:00Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "fdc-forecast-docket-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/fdc-forecast-docket-2026-11-29/",
+   "decision_id": "fd_b44f25cdd526441388ca1b2e",
+   "ip_flagged": 0,
+   "merkle_root": "4a6d395880181b88ac073ed889c8174fc921a088e77d3276a7a607253406046f",
+   "seal_label": "OMEGA-000000837",
+   "seal_number": 837,
+   "sealed_at": "2026-11-28T22:20:11Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_fdc_offline.py: exit 0 \u00b7 OK: FDC verified \u2014 5 members re-run from clean copies, 4 supported, 1 preserved negative"
+  },
+  "cfi-conformal-forecast-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/cfi-conformal-forecast-2026-11-29/",
+   "decision_id": "fd_f5df6d2b68284a9c805d63b0",
+   "ip_flagged": 0,
+   "merkle_root": "145c4a86a78300266c8c406ec639d1a4d79181be2567a5f6b6200d8f05bc8c5a",
+   "seal_label": "OMEGA-000000818",
+   "seal_number": 818,
+   "sealed_at": "2026-11-28T20:57:00Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_cfi_offline.py: exit 0 \u00b7 OK: CFI verified \u2014 2 salts, 320 arm-world rows re-derived, 241 memory entries checked"
+  },
+  "ada-adaptive-conformal-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/ada-adaptive-conformal-2026-11-29/",
+   "decision_id": "fd_22f0c2f4f32e4954919206e3",
+   "ip_flagged": 0,
+   "merkle_root": "43c28d36eeb024fd43ddacb5b8d5f2813c1923be70e55944b80dcae472406009",
+   "seal_label": "OMEGA-000000820",
+   "seal_number": 820,
+   "sealed_at": "2026-11-28T21:15:37Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_ada_offline.py: exit 0 \u00b7 OK: ADA verified \u2014 2 salts, 256 arm-world rows re-derived, 253 memory entries checked"
+  }
+ }
+}
