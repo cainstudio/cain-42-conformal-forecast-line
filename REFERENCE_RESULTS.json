@@ -1,0 +1,66 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 4,
+  "PASS": 4,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 4,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ada-adaptive-conformal-2026-11-29",
+   "seal": "OMEGA-000000820",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_ada_offline.py",
+   "tail": "OK: ADA verified \u2014 2 salts, 256 arm-world rows re-derived, 253 memory entries checked",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.14
+  },
+  {
+   "bundle": "cfi-conformal-forecast-2026-11-29",
+   "seal": "OMEGA-000000818",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_cfi_offline.py",
+   "tail": "OK: CFI verified \u2014 2 salts, 320 arm-world rows re-derived, 241 memory entries checked",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.34
+  },
+  {
+   "bundle": "fdc-forecast-docket-2026-11-29",
+   "seal": "OMEGA-000000837",
+   "listing": "MANIFEST.json",
+   "files_verified": 108,
+   "verifier": "verify_fdc_offline.py",
+   "tail": "OK: FDC verified \u2014 5 members re-run from clean copies, 4 supported, 1 preserved negative",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 11.2
+  },
+  {
+   "bundle": "rbc-robust-conformal-2026-11-29",
+   "seal": "OMEGA-000000829",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_rbc_offline.py",
+   "tail": "OK: RBC verified \u2014 2 salts, 256 arm-world rows re-derived, 241 memory entries checked",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.13
+  }
+ ]
+}
